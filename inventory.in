@@ -1,1 +1,3 @@
 
+[AWS_Servers_Group1]
+AWS_Server01 ansible_host=13.211.233.172 ansible_user=ubuntu
